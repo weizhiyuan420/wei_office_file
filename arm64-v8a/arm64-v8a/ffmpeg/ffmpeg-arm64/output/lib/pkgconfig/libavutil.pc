@@ -1,0 +1,14 @@
+prefix=/home/ring1/lebo/ijkplayer-lebo/android/contrib/build/ffmpeg-arm64/output
+exec_prefix=${prefix}
+libdir=/home/ring1/lebo/ijkplayer-lebo/android/contrib/build/ffmpeg-arm64/output/lib
+includedir=/home/ring1/lebo/ijkplayer-lebo/android/contrib/build/ffmpeg-arm64/output/include
+
+Name: libavutil
+Description: FFmpeg utility library
+Version: 56.31.100
+Requires: 
+Requires.private: 
+Conflicts:
+Libs: -L${libdir}  -lavutil -pthread -lm
+Libs.private: 
+Cflags: -I${includedir}

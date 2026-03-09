@@ -1,0 +1,14 @@
+prefix=/home/ring1/lebo/ijkplayer-lebo/android/contrib/build/ffmpeg-arm64/output/shared
+exec_prefix=${prefix}
+libdir=/home/ring1/lebo/ijkplayer-lebo/android/contrib/build/ffmpeg-arm64/output/shared/lib
+includedir=/home/ring1/lebo/ijkplayer-lebo/android/contrib/build/ffmpeg-arm64/output/shared/include
+
+Name: libswresample
+Description: FFmpeg audio resampling library
+Version: 3.5.100
+Requires: libavutil >= 56.31.100
+Requires.private: 
+Conflicts:
+Libs: -L${libdir}  -llbffmpeg -lm
+Libs.private: 
+Cflags: -I${includedir}

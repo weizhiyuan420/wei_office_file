@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="app_name">com.hpplay.hisi.test</string>
+    <string name="dummy_button">Click 33</string>
+    <string name="dummy_button1">Click 5</string>
+    <string name="dummy_button2">Click 10</string>
+    <string name="dummy_button3">Click 16</string>
+    <string name="dummy_content">MediaCodec\nH264 Decoder\nTest</string>
+
+</resources>

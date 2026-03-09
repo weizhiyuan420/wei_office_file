@@ -1,0 +1,14 @@
+prefix=/home/ring1/lebo/ijkplayer-lebo/android/contrib/build/ffmpeg-arm64/output/shared
+exec_prefix=${prefix}
+libdir=/home/ring1/lebo/ijkplayer-lebo/android/contrib/build/ffmpeg-arm64/output/shared/lib
+includedir=/home/ring1/lebo/ijkplayer-lebo/android/contrib/build/ffmpeg-arm64/output/shared/include
+
+Name: libavformat
+Description: FFmpeg container format library
+Version: 58.29.100
+Requires: libavcodec >= 58.54.100, libswresample >= 3.5.100, libavutil >= 56.31.100
+Requires.private: 
+Conflicts:
+Libs: -L${libdir}  -llbffmpeg -lm -lz -lssl -ldl -lcrypto -ldl
+Libs.private: 
+Cflags: -I${includedir}
